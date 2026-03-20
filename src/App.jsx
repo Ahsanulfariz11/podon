@@ -1,6 +1,7 @@
 import React from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
 import { Toaster } from 'sonner';
+import { Analytics } from '@vercel/analytics/react';
 import LandingPage from './pages/LandingPage.jsx';
 import CrudPage from './pages/CrudPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="/admin" element={<CrudPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
+        <Analytics />
       </ErrorBoundary>
     </HashRouter>
   );
